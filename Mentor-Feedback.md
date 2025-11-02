@@ -1,3 +1,5 @@
+## Wat vind ik?
+
 1. Je bent één keer per week aanwezig op het afgesproken moment
 
 - Komt nooit opdagen ---😎------------------------- Komt elke dag
@@ -26,3 +28,7 @@
 
 - Geen feedback ------😎---------------------- Drowning in feedback
 
+
+## Wat vinden de eerstejaars?
+
+Vanuit de eerstejaars heb ik feedback ontvangen op mijn mentoren. Daarin kwam naar voren dat ik veel kennis heb van code, en wat handige plugins heb voor in bijvoorbeeld Figma. Ik kan duidelijk en fijn uitleggen waardoor de eerstejaars het vaak in een keer ook begrijpen. Ook gaven de leerlingen aan dat zij het fijner zouden vinden als ik wat meer het voortouw neem en de leiding pak als er een opdracht gedaan moet worden, dit omdat ze op die manier wat fijner en georganiseerder kunnen werken. Ik zal dit dus mee nemen naar de volgende keer, om er zo voor te zorgen dat ik de leerlingen extra goed kan helpen.

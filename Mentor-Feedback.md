@@ -1,5 +1,7 @@
 ## Wat vind ik?
 
+😎 = Waar ik vind dat ik sta
+
 1. Je bent één keer per week aanwezig op het afgesproken moment
 
 - Komt nooit opdagen ---😎------------------------- Komt elke dag
